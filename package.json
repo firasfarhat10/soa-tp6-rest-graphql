@@ -1,0 +1,23 @@
+{
+  "name": "soa-tp6-rest-graphql",
+  "version": "1.0.0",
+  "description": "TP6 SOA REST GraphQL RxDB",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/app.test.js"
+  },
+  "keywords": [],
+  "author": "Firas Farhat",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "graphql": "^16.14.0",
+    "graphql-http": "^1.22.4",
+    "lokijs": "^1.5.12",
+    "rxdb": "^17.2.0",
+    "rxjs": "^7.8.2",
+    "supertest": "^7.2.2"
+  }
+}
